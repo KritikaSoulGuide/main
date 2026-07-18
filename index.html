@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kritika Khurana | Rediscover Yourself</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kritika Khurana holds Akashic Records readings, healing sessions, and teaching classes online. Book a session, join a group journey, or reserve your seat for the Full Moon Release on July 29.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F5EFE4;
+    --paper-2: #ECE3D0;
+    --paper-3: #E2D6BC;
+    --ink: #211A17;
+    --ink-soft: #4A3E38;
+    --ink-muted: #766A61;
+    --sindoor: #8B1A26;
+    --sindoor-deep: #5C0E17;
+    --brass: #A88347;
+    --brass-light: #D4B380;
+    --rule: rgba(34, 27, 24, 0.13);
+    --rule-strong: rgba(34, 27, 24, 0.32);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 { overflow-wrap: break-word; }
+
+  .eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--brass);
+  }
+
+  /* HERO ============================================ */
+  .hero {
+    background:
+      radial-gradient(ellipse at 50% 100%, rgba(168, 131, 71, 0.18) 0%, transparent 55%),
+      linear-gradient(180deg, #6B0F1A 0%, #4A0B15 100%);
+    color: var(--paper);
+    padding: 44px 32px 92px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-mark {
+    font-size: 11px;
+    letter-spacing: 0.35em;
+    color: rgba(245, 239, 228, 0.75);
+    padding-bottom: 24px;
+    max-width: 220px;
+    margin: 0 auto 88px;
+    position: relative;
+  }
+  .hero-mark::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 30%;
+    right: 30%;
+    height: 1px;
+    background: rgba(245, 239, 228, 0.24);
+  }
+  .hero h1 {
+    font-family: 'Instrument Serif', 'Times New Roman', serif;
+    font-weight: 400;
+    font-size: clamp(58px, 11vw, 148px);
+    line-height: 0.95;
+    margin: 0 0 36px;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--brass-light);
+    display: block;
+    margin-top: 4px;
+  }
+  .hero-sub {
+    max-width: 540px;
+    margin: 0 auto 44px;
+    font-size: 17px;
+    color: rgba(245, 239, 228, 0.85);
+    line-height: 1.65;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .hero-note {
+    margin-top: 72px;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(245, 239, 228, 0.55);
+  }
+
+  /* BUTTONS ========================================== */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 26px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    min-height: 44px;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn .arrow { transition: transform 0.22s ease; display: inline-block; }
+  .btn:hover .arrow { transform: translateX(3px); }
+
+  .btn-primary { background: var(--sindoor); color: var(--paper); }
+  .btn-primary:hover { background: var(--sindoor-deep); }
+
+  .hero .btn-outline {
+    background: transparent;
+    color: var(--paper);
+    border-color: rgba(245, 239, 228, 0.35);
+  }
+  .hero .btn-outline:hover { background: rgba(245, 239, 228, 0.08); border-color: rgba(245, 239, 228, 0.5); }
+
+  .card .btn {
+    padding: 13px 22px;
+    font-size: 13px;
+  }
+  .card .btn-outline {
+    background: transparent;
+    color: var(--sindoor);
+    border-color: var(--sindoor);
+  }
+  .card .btn-outline:hover { background: var(--sindoor); color: var(--paper); }
+
+  /* ABOUT STRIP ====================================== */
+  .about {
+    background: var(--paper);
+    padding: 88px 32px;
+    text-align: center;
+  }
+  .about-inner { max-width: 660px; margin: 0 auto; }
+  .about .eyebrow { display: block; margin-bottom: 24px; }
+  .about p {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(24px, 3.5vw, 34px);
+    line-height: 1.4;
+    color: var(--ink);
+    margin: 0;
+    font-weight: 400;
+  }
+  .about em { color: var(--sindoor); font-style: italic; }
+
+  /* FULL MOON EVENT BANNER =========================== */
+  .event-banner {
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(212, 179, 128, 0.18) 0%, transparent 55%),
+      linear-gradient(135deg, #4A0B15 0%, #2E080F 100%);
+    color: var(--paper);
+    padding: 72px 32px;
+  }
+  .event-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(200px, 280px) 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .event-date {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border-right: 1px solid rgba(245, 239, 228, 0.22);
+    padding-right: 40px;
+  }
+  .event-date-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--brass-light);
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+  .event-date-day {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: rgba(245, 239, 228, 0.7);
+    line-height: 1;
+  }
+  .event-date-number {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(88px, 12vw, 128px);
+    line-height: 0.9;
+    color: var(--paper);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    margin: 8px 0 6px;
+  }
+  .event-date-month {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(245, 239, 228, 0.75);
+    font-weight: 500;
+  }
+  .event-content h2 {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(40px, 5.5vw, 60px);
+    margin: 0 0 20px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.015em;
+  }
+  .event-content h2 em { font-style: italic; color: var(--brass-light); }
+  .event-content p {
+    margin: 0 0 28px;
+    color: rgba(245, 239, 228, 0.82);
+    font-size: 16px;
+    line-height: 1.65;
+    max-width: 540px;
+  }
+
+  /* SECTIONS ========================================= */
+  .section {
+    padding: 104px 32px 88px;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .section-alt {
+    background: var(--paper-2);
+    padding: 104px 32px 88px;
+  }
+  .section-alt .section-inner { max-width: 1180px; margin: 0 auto; }
+
+  .section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 60px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--rule-strong);
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .section-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(30px, 4.2vw, 46px);
+    line-height: 1.05;
+    color: var(--ink);
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .section-meta {
+    font-size: 13px;
+    color: var(--ink-muted);
+    max-width: 320px;
+    text-align: right;
+    line-height: 1.55;
+  }
+
+  /* CARD GRID ======================================== */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 30px 28px 26px;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.28s ease, transform 0.28s ease;
+    position: relative;
+  }
+  .section-alt .card { background: var(--paper); }
+  .card:hover {
+    border-color: var(--sindoor);
+    transform: translateY(-2px);
+  }
+  .card-tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--brass);
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+  .card-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 28px;
+    line-height: 1.1;
+    color: var(--ink);
+    margin: 0 0 16px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .card-title em { font-style: italic; color: var(--sindoor); }
+  .card-desc {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    margin: 0 0 26px;
+    flex-grow: 1;
+  }
+  .card-actions {
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+  }
+
+  /* FEATURED CARD (Transformation Pack) ============== */
+  .card-featured {
+    background: var(--paper);
+    padding: 52px 44px 44px;
+    border: 1px solid var(--rule-strong);
+    position: relative;
+  }
+  .card-featured::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    width: 60px;
+    height: 4px;
+    background: var(--sindoor);
+  }
+  .card-featured .card-title { font-size: clamp(36px, 5vw, 52px); margin-bottom: 24px; }
+  .card-featured .card-desc { font-size: 16.5px; max-width: 620px; line-height: 1.7; margin-bottom: 32px; }
+  .card-featured .card-actions { padding-top: 28px; }
+
+  /* FOOTER =========================================== */
+  footer {
+    background: #1A1310;
+    color: var(--paper);
+    padding: 72px 32px 44px;
+    text-align: center;
+  }
+  .footer-mark {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-size: 34px;
+    margin-bottom: 24px;
+    color: var(--brass-light);
+    letter-spacing: -0.01em;
+  }
+  .footer-contact {
+    display: flex;
+    gap: 36px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+  }
+  .footer-contact a {
+    color: var(--paper);
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(245, 239, 228, 0.3);
+    padding-bottom: 2px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .footer-contact a:hover { border-color: var(--brass-light); color: var(--brass-light); }
+  .footer-note {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: rgba(245, 239, 228, 0.5);
+    letter-spacing: 0.02em;
+  }
+
+  /* RESPONSIVE ======================================= */
+  @media (max-width: 900px) {
+    .event-inner { gap: 40px; }
+  }
+
+  @media (max-width: 720px) {
+    .hero { padding: 32px 20px 68px; }
+    .hero-mark { margin-bottom: 60px; }
+    .hero h1 { font-size: clamp(52px, 15vw, 96px); }
+    .hero-sub { font-size: 16px; }
+    .hero-note { margin-top: 56px; }
+
+    .about { padding: 68px 20px; }
+    .about p { font-size: clamp(22px, 5.5vw, 28px); }
+
+    .event-banner { padding: 56px 20px; }
+    .event-inner {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .event-date {
+      border-right: none;
+      border-bottom: 1px solid rgba(245, 239, 228, 0.22);
+      padding-right: 0;
+      padding-bottom: 28px;
+    }
+    .event-date-number { font-size: clamp(76px, 20vw, 108px); }
+    .event-content h2 { font-size: clamp(36px, 9vw, 52px); }
+
+    .section { padding: 72px 20px 56px; }
+    .section-alt { padding: 72px 20px 56px; }
+    .section-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+    }
+    .section-title { font-size: clamp(28px, 7vw, 38px); }
+    .section-meta { text-align: left; max-width: none; }
+
+    .grid, .grid-3 {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .card { padding: 26px 22px 22px; }
+    .card-title { font-size: 26px; }
+    .card-desc { font-size: 15px; }
+    .card-featured { padding: 36px 24px 28px; }
+    .card-featured .card-title { font-size: clamp(28px, 7vw, 38px); }
+    .card-featured .card-desc { font-size: 15.5px; }
+
+    footer { padding: 52px 20px 32px; }
+    .footer-contact {
+      gap: 20px;
+      flex-direction: column;
+      align-items: center;
+    }
+    .footer-contact a { font-size: 14px; }
+  }
+
+  @media (max-width: 420px) {
+    .hero h1 { font-size: 48px; }
+    .hero-sub { font-size: 15.5px; padding: 0 4px; }
+    .hero-mark { font-size: 10.5px; letter-spacing: 0.28em; }
+    .hero-note { font-size: 10px; letter-spacing: 0.18em; }
+
+    .about { padding: 56px 20px; }
+    .about p { font-size: 21px; line-height: 1.45; }
+
+    .event-banner { padding: 48px 20px; }
+    .event-date-number { font-size: 68px; }
+    .event-date-eyebrow { font-size: 10px; letter-spacing: 0.22em; }
+    .event-content h2 { font-size: 34px; }
+    .event-content p { font-size: 15px; }
+
+    .section { padding: 60px 20px 44px; }
+    .section-alt { padding: 60px 20px 44px; }
+    .section-title { font-size: 28px; }
+
+    .card { padding: 24px 20px 20px; }
+    .card-title { font-size: 24px; }
+    .card-desc { font-size: 14.5px; margin-bottom: 20px; }
+    .card-tag { font-size: 10px; letter-spacing: 0.18em; }
+    .card-actions { padding-top: 18px; }
+    .card-featured { padding: 30px 22px 24px; }
+    .card-featured .card-title { font-size: 30px; }
+
+    .btn { padding: 14px 22px; font-size: 13.5px; }
+    .card .btn { padding: 13px 20px; font-size: 12.5px; }
+
+    .footer-mark { font-size: 28px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO ============================================ -->
+  <section class="hero">
+    <div class="hero-mark">KRITIKA KHURANA</div>
+    <h1>Rediscover<em>Yourself</em></h1>
+    <p class="hero-sub">Akashic Records readings, healing sessions, and teaching classes. All held online.</p>
+    <div class="hero-cta">
+      <a href="#sessions" class="btn btn-primary">Book a session <span class="arrow">&rarr;</span></a>
+      <a href="#teachings" class="btn btn-outline">Explore teachings</a>
+    </div>
+    <div class="hero-note">All sessions online · Zoom &nbsp;/&nbsp; WhatsApp</div>
+  </section>
+
+  <!-- ABOUT ============================================ -->
+  <section class="about">
+    <div class="about-inner">
+      <span class="eyebrow">A note from Kritika</span>
+      <p>Healing does not happen with one tool or one method. Each soul carries a different story. My work is to <em>meet you where you are</em>, and hold the space you need.</p>
+    </div>
+  </section>
+
+  <!-- FULL MOON RELEASE ================================ -->
+  <section class="event-banner" id="fullmoon">
+    <div class="event-inner">
+      <div class="event-date">
+        <span class="event-date-eyebrow">Preparation for the 8/8 Portal</span>
+        <span class="event-date-day">Wednesday</span>
+        <span class="event-date-number">29</span>
+        <span class="event-date-month">July 2026</span>
+      </div>
+      <div class="event-content">
+        <h2><em>Full Moon</em> Release</h2>
+        <p>Held live online on the night of the full moon. Kritika guides you to release what is no longer yours to carry, so you can enter the 8/8 portal on August 8 clear, and ready to embody what wants to come through you.</p>
+        <a href="https://rzp.io/rzp/fullmoonrelease" class="btn btn-primary" target="_blank" rel="noopener">Reserve your seat <span class="arrow">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1:1 SESSIONS ===================================== -->
+  <section id="sessions" class="section">
+    <div class="section-header">
+      <h2 class="section-title">One-on-One Sessions</h2>
+      <div class="section-meta">Fifteen private modalities. All held online.</div>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="card-tag">60–75 min · Signature</span>
+        <h3 class="card-title"><em>Soul</em>Script Session</h3>
+        <p class="card-desc">Kritika accesses your Soul Records (Akashic Field) and the Life-Between-Life space. Reads soul contracts, karmic loops, and stuck patterns. Deeper than tarot. This is a soul conversation.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/wpjR9XEj" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">45 min · 1:1</span>
+        <h3 class="card-title">Tarot Reading</h3>
+        <p class="card-desc">A focused, card-based reading for your specific questions. You'll get insights, clear direction, and healing suggestions based on what shows up in your energy.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/MnwWKJd" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Grief &amp; Womb Healing</h3>
+        <p class="card-desc">Emotional healing space for miscarriage, abortion, lost pregnancies, mother-line trauma, and womb disconnection. Tender work, held with depth.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/2llyjVx" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Souls in Transition</span>
+        <h3 class="card-title">Soul Communication</h3>
+        <p class="card-desc">Kritika connects with your crossed-over loved ones and brings back messages from the other side.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/soulcommunicationkritika" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Pet Communication</h3>
+        <p class="card-desc">Kritika connects with your pet's soul, whether living or crossed over, to understand their emotional state and bring back any messages they have for you.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/5wgWfeCE" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Past Life Regression</h3>
+        <p class="card-desc">A hypnosis-based session that takes you into past-life memories to find the root of patterns that keep repeating in this life.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Psychic Mediumship</h3>
+        <p class="card-desc">Kritika tunes into the spiritual realm and brings through messages, insights, and guidance from beyond the physical.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Shamanic Healing</h3>
+        <p class="card-desc">Ancient shamanic tools for self-discovery. Works to restore balance in the parts of your life that feel out of alignment.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">The Art of Scrying</span>
+        <h3 class="card-title">Crystal Ball Gazing</h3>
+        <p class="card-desc">Also called scrying. Kritika gazes into a crystal ball to see what's coming up in your life across the areas that matter to you.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Crystal Guidance</h3>
+        <p class="card-desc">Kritika works with the energies of specific crystals to give you clarity and support on what you're currently walking through.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Chakra Balancing</h3>
+        <p class="card-desc">A 1:1 session to identify what's out of balance in your chakras and bring your energy system back into alignment.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Access Bars Facilitation</h3>
+        <p class="card-desc">An energy modality that works with 32 specific points on the head. Releases stuck thoughts, old beliefs, and patterns that don't serve you anymore.</p>
+        <div class="card-actions">
+          <a href="https://www.instagram.com/kritikakapoor0309" class="btn btn-outline" target="_blank" rel="noopener">Message Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Emotional Freedom Technique</span>
+        <h3 class="card-title">EFT</h3>
+        <p class="card-desc">Tapping through specific acupressure points, paired with focused intention. Kritika uses this to release emotional charge from anxiety, limiting beliefs, or trauma.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/Cssnk9YT" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">1:1 Session</span>
+        <h3 class="card-title">Energy Protection &amp; Aura Cleansing</h3>
+        <p class="card-desc">Clears your aura of foreign or stagnant energies. Kritika also installs simple practices you can use daily to stay protected.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/d9EzVzu" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Advanced 1:1</span>
+        <h3 class="card-title"><em>Deep</em> Healing Session</h3>
+        <p class="card-desc">A longer, deeper 1:1 healing for people who are ready to go beyond surface work.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/TYdzjQFV" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- THE DEEPER JOURNEY =============================== -->
+  <section class="section-alt">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2 class="section-title">The Deeper Journey</h2>
+        <div class="section-meta">For those done with surface work.</div>
+      </div>
+      <article class="card card-featured">
+        <span class="card-tag">Four Sessions · Committed Journey</span>
+        <h3 class="card-title"><em>Four-Session</em> Transformation Pack</h3>
+        <p class="card-desc">A four-session healing journey for people ready to commit. Session one opens your Soul Records. Sessions two and three are advanced healings customized to you (options include inner child, past life, or ancestral work). The final session integrates and anchors the shift.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/LRxjFHp" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- GROUP PROGRAMS =================================== -->
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">Group Programs</h2>
+      <div class="section-meta">Group programs held in a small circle.</div>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="card-tag">7 Days · Guided</span>
+        <h3 class="card-title">Back to Self</h3>
+        <p class="card-desc">A 7-day guided program. Daily meditations and reflections to bring you back to yourself, underneath all the noise you're carrying.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/backtoself" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Group Journey</span>
+        <h3 class="card-title">Ancestral Healing</h3>
+        <p class="card-desc">Group work with your mother-line and father-line. Clears inherited patterns and restores what's been passed down as blessing.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/ancestralhealingkritika" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Devotional Initiation</span>
+        <h3 class="card-title"><em>Devi</em> Codes</h3>
+        <p class="card-desc">A devotional initiation into the divine feminine. You'll meet the Devi within her many forms and learn to embody her codes in your actual life.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/devicodes" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MASTERCLASSES ==================================== -->
+  <section id="teachings" class="section-alt">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2 class="section-title">Masterclasses &amp; Teachings</h2>
+        <div class="section-meta">For people who want to learn the tools themselves.</div>
+      </div>
+    <div class="grid">
+      <article class="card">
+        <span class="card-tag">4-Day Class · Signature</span>
+        <h3 class="card-title">Learn <em>Soul Records</em></h3>
+        <p class="card-desc">Kritika's signature 4-day teaching. You'll learn to access and read Soul Records yourself. A proper introduction to the Akashic Field.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/yl3a2zCq" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">2-Day Immersive</span>
+        <h3 class="card-title">Chakra Alignment Masterclass</h3>
+        <p class="card-desc">A two-day class. You'll learn to identify chakra imbalances and self-align your own energy system between sessions.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/chakra2dayprogram" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Masterclass</span>
+        <h3 class="card-title">Energy Cleansing &amp; Protection</h3>
+        <p class="card-desc">Practical daily tools you can use to cleanse your energy field. Also covers protection practices for anyone working in high-drain environments.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/ecpskritika" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Teaching Class</span>
+        <h3 class="card-title">Tarot, Intuitive &amp; Empowered</h3>
+        <p class="card-desc">The teaching version of Kritika's tarot work. You'll learn to read the cards intuitively and build your own grounded practice.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/KazbYHZw" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Teaching Class</span>
+        <h3 class="card-title">Chakra Healing &amp; Balancing</h3>
+        <p class="card-desc">The teaching class. Learn techniques to balance chakras for yourself, and eventually for others.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/NNt19LL" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="card-tag">Masterclass</span>
+        <h3 class="card-title"><em>Trust</em> Your Intuition</h3>
+        <p class="card-desc">A masterclass focused on the intuitive gifts you already carry. About learning to trust what you already know.</p>
+        <div class="card-actions">
+          <a href="https://rzp.io/rzp/trustyourintution" class="btn btn-primary" target="_blank" rel="noopener">Book with Kritika <span class="arrow">&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <!-- FOOTER =========================================== -->
+  <footer>
+    <div class="footer-mark">Kritika Khurana</div>
+    <div class="footer-contact">
+      <a href="mailto:kritika@kritikasoulguide.com">kritika@kritikasoulguide.com</a>
+      <a href="https://www.instagram.com/kritikakapoor0309" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="footer-note">Held with love, depth, and integrity</div>
+  </footer>
+
+</body>
+</html>
